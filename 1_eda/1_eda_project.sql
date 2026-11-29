@@ -27,3 +27,29 @@ GROUP BY
 ORDER BY
     demand_count DESC
 LIMIT 10;
+
+/*
+Summary:
+- SQL (29,221) and Python (28,776) are the core skills, each appearing in
+  about two thirds of the 43,853 remote Data Engineer postings
+- Cloud platforms come next: AWS and Azure rank 3rd and 4th, with GCP 10th
+- Modern data stack tools follow closely: Spark, Airflow, Snowflake and
+  Databricks each appear in thousands of postings
+- Java is the only other programming language in the top 10
+
+Results:
+┌────────────┬──────────────┐
+│   skills   │ demand_count │
+├────────────┼──────────────┤
+│ sql        │ 29221        │
+│ python     │ 28776        │
+│ aws        │ 17823        │
+│ azure      │ 14143        │
+│ spark      │ 12799        │
+│ airflow    │ 9996         │
+│ snowflake  │ 8639         │
+│ databricks │ 8183         │
+│ java       │ 7267         │
+│ gcp        │ 6446         │
+└────────────┴──────────────┘
+*/

@@ -10,10 +10,6 @@ A collection of SQL data engineering projects, built with **DuckDB** and **Mothe
 
 *More projects will be added as I work through them.*
 
-## Lessons
-
-The [Lessons](Lessons/) folder holds the practice queries I wrote while learning. It covers VS Code setup, data modelling and joins.
-
 ## Tech Stack
 
 - **SQL**

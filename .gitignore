@@ -11,3 +11,6 @@
 .vscode/
 Thumbs.db
 .DS_Store
+
+# Personal practice work (kept locally)
+Lessons/
