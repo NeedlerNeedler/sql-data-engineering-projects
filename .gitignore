@@ -1,0 +1,13 @@
+# Secrets and local config
+.env
+*.env
+
+# Local database files
+*.duckdb
+*.duckdb.wal
+*.db
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+.DS_Store
